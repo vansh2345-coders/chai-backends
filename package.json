@@ -1,0 +1,28 @@
+{
+  "name": "chai-backend",
+  "version": "1.0.0",
+  "description": "a chai and backend code series",
+  "type": "commonjs",
+  "keywords": [
+    "chai",
+    "javascript",
+    "backend"
+  ],
+  "homepage": "https://github.com/vansh2345-coders/chai-backends#readme",
+  "bugs": {
+    "url": "https://github.com/vansh2345-coders/chai-backends/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vansh2345-coders/chai-backends.git"
+  },
+  "license": "ISC",
+  "author": "vansh jain",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
